@@ -4,4 +4,5 @@ def diff(old: dict, new: dict) -> dict:
     changed = {k: (old[k], new[k]) for k in old if k in new and old[k] != new[k]}
     return {"added": added, "removed": removed, "changed": changed}
 
-print(diff({"name": "Hima", "age": 30}, {"name": "Hima", "age": 31, "city": "Boston"}))
+if __name__ == "__main__":
+    print(diff({"name": "Hima", "age": 30}, {"name": "Hima", "age": 31, "city": "Boston"}))
